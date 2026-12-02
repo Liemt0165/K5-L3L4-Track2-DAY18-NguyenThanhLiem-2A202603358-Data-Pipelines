@@ -6,7 +6,7 @@
 - **MSSV:** `2A202603358`
 - **Lớp:** L3L4 - Track2
 - **Repo bài nộp:** https://github.com/NguyenThanhLiem2A/K5-L3L4-Track2-DAY18-NguyenThanhLiem-2A202603358-Data-Pipelines
-- **Commit được nộp:** *(điền mã commit sau khi `git commit`)*
+- **Commit được nộp:** `1797611`
 - **Môi trường thực tế:** Windows 11, Python `3.14.9`, `pytest 8.4.2`
 
 ## 2. Tóm tắt cách làm
